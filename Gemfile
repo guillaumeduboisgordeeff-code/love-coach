@@ -20,7 +20,7 @@ gem "bootstrap", "~> 5.3"             # Framework CSS Bootstrap
 gem "autoprefixer-rails"              # Préfixes CSS automatiques
 gem "font-awesome-sass", "~> 6.1"     # Icônes Font Awesome
 gem "sassc-rails"                     # Compilation SCSS
-gem "image_processing", "~> 2.2"      # Variantes d'images (Active Storage)
+gem "image_processing", "~> 2.3"      # Variantes d'images (Active Storage)
 
 # === Authentification et formulaires ===
 gem "devise"                          # Authentification (inscription, connexion)
