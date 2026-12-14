@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 # === Rails et base de données ===
 gem "rails", "~> 8.1.4", ">= 8.1.4.1"
-gem "pg", "~> 1.1"                    # Base de données PostgreSQL
+gem "pg", "~> 1.7"                    # Base de données PostgreSQL
 gem "bootsnap", require: false        # Réduit le temps de démarrage grâce au cache
 
 # === Serveur web et déploiement ===
