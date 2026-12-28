@@ -27,7 +27,7 @@ gem "devise"                          # Authentification (inscription, connexion
 gem "simple_form", github: "heartcombo/simple_form" # Formulaires simplifiés
 
 # === IA (RubyLLM) ===
-gem "ruby_llm", "~> 2.2"              # Interface unifiée vers les IA (OpenAI, etc.)
+gem "ruby_llm", "~> 2.3"              # Interface unifiée vers les IA (OpenAI, etc.)
 gem "kramdown"                        # Conversion Markdown -> HTML
 gem "kramdown-parser-gfm"             # Support du Markdown "GitHub-flavored"
 gem "rouge"                           # Coloration syntaxique des blocs de code
